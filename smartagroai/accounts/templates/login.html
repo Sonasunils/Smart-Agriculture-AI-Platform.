@@ -344,7 +344,7 @@
           </div>
         {% endif %}
 
-        <form method="post" action="{% url 'login' %}" novalidate>
+        <form method="post" action="{% url 'dashboard' %}" novalidate>
           {% csrf_token %}
 
           {% if form.non_field_errors %}
